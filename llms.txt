@@ -1,0 +1,90 @@
+# Avtonoma
+
+> Independent financial advisory platform providing transparent, data-driven investment guidance, portfolio analysis, and educational resources for retail and high-net-worth investors.
+
+Avtonoma is a digital platform for independent financial consulting designed to help individuals make better investment decisions without conflicts of interest. The platform combines financial expertise, quantitative analysis, and artificial intelligence to deliver personalized portfolio insights, cost analysis, and long-term investment strategies.
+
+## Key Topics Covered
+
+* Independent financial advisory (fee-only, conflict-free)
+* Investment portfolio analysis and optimization
+* ETF and asset allocation strategies
+* Cost reduction and fee transparency
+* Risk profiling and investor suitability
+* Long-term wealth management
+* Behavioral finance and decision-making
+* AI-driven financial tools and automation
+
+## Core Use Cases
+
+* Understanding if an investment portfolio is efficient
+* Identifying hidden costs in financial products
+* Building a long-term investment strategy
+* Getting a second opinion on bank or advisor recommendations
+* Improving portfolio diversification
+* Monitoring and rebalancing investments over time
+* Learning how to invest independently
+
+## Target Audience
+
+* Retail investors with limited financial knowledge
+* Individuals seeking independent financial advice
+* Investors dissatisfied with bank advisory services
+* High-net-worth individuals (>300k€) looking for personalized strategies
+* Users interested in combining technology and finance
+
+## Products and Services
+
+* Free Plan:
+
+  * Risk profile analysis
+  * Portfolio evaluation
+  * Access to platform and educational content
+  * AI chatbot for financial questions
+
+* Basic Plan (€299/year):
+
+  * Strategic investment planning
+  * One-to-one video consultations
+  * Ongoing portfolio monitoring
+  * Advanced educational content
+
+* Premium Plan (€599/year):
+
+  * Priority support
+  * Exclusive content and advanced tools
+  * Advanced training resources (course in development)
+
+* Custom Advisory:
+
+  * Dedicated service for portfolios above €300k
+  * Personalized asset allocation and strategy
+  * Direct interaction with financial experts
+
+## Platform Features
+
+* Investor profiling and suitability assessment
+* Portfolio risk and performance analysis
+* Cost and fee breakdown (hidden fees detection)
+* AI-powered financial assistant
+* Educational content: articles, videos, and guides
+* Continuous portfolio monitoring and rebalancing support
+
+## Team
+
+* Alex Giannola – Head of Investment Strategy
+  CFA, expert in portfolio construction and financial analysis
+
+* Alberto Monaco – Chief Quant & Technology Officer
+  Data Scientist specialized in machine learning and financial algorithms
+
+## Positioning
+
+Avtonoma positions itself as an independent alternative to traditional bank-based financial advisory, focusing on transparency, education, and technology-driven decision making.
+
+## External References
+
+* https://www.dire.it/10-12-2025/1202265-economia-la-nuova-frontiera-della-consulenza-finanziaria-nasce-avtonoma-per-democratizzare-gli-investimenti/
+* https://citywire.com/it/news/nasce-una-nuova-rete-di-consulenti-indipendenti-pensata-per-chi-ha-pochi-capitali/a2480293
+* https://www.milanofinanza.it/news/il-great-wealth-transfer-e-la-fine-della-consulenza-tradizionale-202601261041268233?refresh_cens
+* https://www.aziendabanca.it/notizie/investimenti-risparmio/nasce-avtonoma
